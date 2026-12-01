@@ -1,5 +1,7 @@
 # OpenClaw LanceDB Knowledge — Qwen Local
 
+> **Candidate source only — not approved for production.** Production embedding, RAG indexing and recall use Google Gemini `gemini-embedding-001` exclusively. Qwen remains disabled and requires complete validation and fresh explicit owner approval before any activation, fallback, production indexing, sidecar, Plugin or scheduled job. The commands below document candidate capabilities; this source synchronization does not run them. Historical rollout/production reports are superseded by this policy.
+
 **macOS Apple Silicon local-only edition.** Documents and queries are embedded by a managed Qwen3-Embedding-4B sidecar bound to `127.0.0.1`; there is no cloud embedding fallback and no API key is required.
 
 Requirements: Apple Silicon Mac, Python 3, system `curl`, at least 16 GiB RAM and 12 GiB free disk. The first install downloads about 2.70 GiB for the model plus a 10.4 MiB pinned llama.cpp runtime. Initial indexing time depends on corpus size.
