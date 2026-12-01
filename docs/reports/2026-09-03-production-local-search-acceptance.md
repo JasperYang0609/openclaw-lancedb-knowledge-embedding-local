@@ -1,5 +1,7 @@
 # Production Local Knowledge Search Acceptance
 
+> **Historical experiment; superseded.** This report records an earlier validation only. It is not current production status or activation approval. Google Gemini `gemini-embedding-001` is the sole production embedding/RAG provider; Qwen remains an incomplete, disabled candidate pending complete tests and new explicit owner approval.
+
 Date: 2026-09-03
 
 Status: `PASS`
